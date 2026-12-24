@@ -1,0 +1,2 @@
+# FirstLauncher
+mc-launcher
